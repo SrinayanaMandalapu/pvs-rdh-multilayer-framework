@@ -1,0 +1,10 @@
+data/
+results/
+results_misc/
+results_kodak/
+__pycache__/
+*.pyc
+*.png
+*.jpg
+*.tiff
+*.jpeg
